@@ -226,7 +226,7 @@ writeData(wb, "Notas", data.frame(Notas = c(
   "Zaffari e Pão de Açúcar: preço de referência encadeado por subitem. 1ª semana = mediana do preço numa única unidade por subitem (coluna Unid.): R$/kg ou R$/L quando a maioria dos produtos tem peso/volume; ovos em R$/dúzia; demais em R$/unid. Depois, preço anterior x variação média (geométrica) dos MESMOS produtos nas duas semanas.",
   "Ceasa/RS (Porto Alegre): mesmo encadeamento sobre o preço MAIS FREQUENTE dos boletins diários; 1ª data = mediana dos produtos do subitem na unidade do boletim (KG, dúzia, unidade); ovos convertidos de caixa de 30 dúzias para dúzia.",
   "ANP: preço médio de revenda do Levantamento de Preços de Combustíveis, Brasil (semana terminada na data da coluna).",
-  "Pão de Açúcar: loja da API = STORE_ID em coleta_pao_de_acucar.R (provisória: 461).",
+  "Pão de Açúcar: preços da loja 461 da API (padrão fixo da série).",
   paste("Gerado em", format(Sys.time(), "%d/%m/%Y %H:%M"), "por resumo_coletas.R"))))
 setColWidths(wb, "Notas", cols = 1, widths = 160)
 

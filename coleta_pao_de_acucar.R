@@ -25,7 +25,7 @@ suppressPackageStartupMessages({
 
 # ---- Parâmetros -------------------------------------------------------------
 PASTA       <- Sys.getenv("PASTA_COLETAS", "Z:/ASSEC/Modelos de Previsão/1_INPC/1_PROJEÇÕES/2_Análises/2_Alta frequência/Coletas/Coleta automática")
-STORE_ID    <- 461          # loja do Pão de Açúcar (PROVISÓRIO: confirmar a loja da conta)
+STORE_ID    <- 461          # loja do Pão de Açúcar - padrão fixo da série (não trocar sem quebrar a comparação semanal)
 MAX_PAGINAS <- 5            # páginas por termo (21 produtos por página)
 PAUSA       <- 0.4          # segundos entre requisições
 DATA_COLETA <- Sys.Date()
@@ -71,7 +71,7 @@ quantidade <- function(nome) {
 busca_gpa <- function(termo, pagina) {
   corpo <- list(terms = termo, page = pagina, sortBy = "relevance",
                 resultsPerPage = 21, allowRedirect = TRUE, storeId = STORE_ID,
-                department = "ecom", customerPlus = TRUE, partner = "linx")
+                department = "ecom", customerPlus = FALSE, partner = "linx")   # sem preço de clube (IBGE: só descontos abertos ao público)
   resp <- RETRY("POST", "https://api.vendas.gpa.digital/pa/search/search",
     add_headers(`User-Agent` = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
                 Origin = "https://www.paodeacucar.com",
@@ -91,7 +91,14 @@ extrai <- function(js) {
       sku        = as.character(p$sku %||% NA),
       nome       = p$name %||% NA_character_,
       marca      = if (is.list(p$brand)) (p$brand$name %||% NA_character_) else (p$brand %||% NA_character_),
-      preco      = as.numeric(p$price %||% NA),
+      # IBGE: desconto só vale se for para qualquer consumidor, numa compra individual.
+      # Promoção só no app ou do tipo "leve X pague Y" -> usa o preço cheio (priceFrom).
+      preco      = {
+        pr <- p$productPromotions %||% list()
+        restrita <- any(vapply(pr, function(x) isTRUE(x$appExclusive) ||
+                                 (!is.null(x$promotionQuantityBuy) && x$promotionQuantityBuy > 1), logical(1)))
+        if (restrita && !is.null(p$priceFrom)) as.numeric(p$priceFrom) else as.numeric(p$price %||% NA)
+      },
       preco_de   = as.numeric(p$priceFrom %||% NA),
       promocao   = !is.null(p$productPromotion),
       estoque    = isTRUE(p$stock),
