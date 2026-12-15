@@ -1,0 +1,151 @@
+subitem;termos;incluir;excluir
+1101002.Arroz;arroz;^arroz;pronto|cozido|risoto|mix|leite|doce|biscoito|farinha|bolinho|snack
+1101051.Feijão - mulatinho;feijao mulatinho;^feijao.*mulatinho;pronto|cozido|kit|tempero|lata|feijoada
+1101052.Feijão - preto;feijao preto;^feijao.*preto;pronto|cozido|tempero|lata|feijoada|bacon|caixa
+1101053.Feijão - macáçar (fradinho);feijao fradinho|feijao caupi;^feijao.*(fradinho|macacar|caupi);pronto|cozido|tempero|lata
+1101073.Feijão - carioca (rajado);feijao carioca;^feijao.*carioca;pronto|cozido|tempero|lata|feijoada|caixa
+1102001.Farinha de arroz;farinha de arroz;^farinha de arroz;
+1102006.Macarrão;macarrao|espaguete;^(macarrao|massa|espaguete|penne|parafuso|talharim|fusilli)( |$);instant|lamen|cup|copo|nissin|miojo|pronto|congelad|fresc|lasanha|molho|nhoque|capelet|ravioli
+1102008.Fubá de milho;fuba;^fuba;
+1102010.Flocos de milho;flocao de milho|flocos de milho;^(flocos de milho|flocao|farinha de milho flocao|milharina|kimilho);cereal|matinal|sucrilhos|nescau|kellogg|acucar
+1102012.Farinha de trigo;farinha de trigo;^farinha de trigo;
+1102023.Farinha de mandioca;farinha de mandioca;^farinha de mandioca;
+1102029.Massa semipreparada;massa fresca|nhoque|capeletti|lasanha congelada|ravioli;^(massa fresca|massa italiana|massa para lasanha|nhoque|capelet|lasanha|ravioli|talharim fresco|tortei|rondelli);molho|mistura|forma|pronta para consumo
+1102061.Macarrão instantâneo;macarrao instantaneo|lamen;^(macarrao instantaneo|lamen|miojo|cup noodles);
+1103002.Batata-doce;batata doce;^batata.?doce;chips|palha|frita|congelad|pure|snack
+1103003.Batata-inglesa;batata;^batata;doce|chips|palha|frita|congelad|pure|snack|baroa|salsa|yacon|pringles|ondulada|sabor|lays|ruffles|smiles|noisette|rustica|aperitivo|lay s|mister potato|tyrrell|rosti|vapor
+1103004.Inhame;inhame;^inhame;
+1103005.Mandioca (aipim);mandioca|aipim;^(mandioca|aipim);farinha|chips|frita|congelad|palito|tapioca|goma|polvilho|fecula|biscoito|cozida
+1103025.Pepino;pepino;^pepino;conserva|vidro|picles
+1103026.Pimentão;pimentao;^pimentao;
+1103028.Tomate;tomate;^tomate;molho|extrato|seco|pelado|polpa|passata|sache|ketchup|catchup|lata|sopa|sardinha
+1103043.Cebola;cebola;^cebola;frita|crispy|desidrat|creme|sopa|anel|aneis|conserva|aperitivo|alho|salsa
+1103044.Cenoura;cenoura;^cenoura;bolo|suco|espaguete
+1104003.Açúcar refinado;acucar refinado;^acucar.*refinado;
+1104004.Açúcar cristal;acucar cristal;^acucar.*cristal;
+1104018.Balas;bala;^(balas?|pirulito)( |$);
+1104023.Chocolate em barra e bombom;chocolate barra|bombom|tablete chocolate;^(chocolate|bombom|bombons|tablete|barra de chocolate);em po|achocolatado|bebida|calda|cobertura|granulado|biscoito|sorvete|cereal|cacau em po
+1104032.Sorvete;sorvete|picole;^(sorvete|picole);casquinha|cobertura|calda
+1104052.Chocolate e achocolatado em pó;achocolatado em po|chocolate em po;^(achocolatado|chocolate em po|cacau em po);liquido|pronto|bebida|200ml|toddynho|biscoito|cereal
+1104067.Açúcar demerara;acucar demerara;^acucar.*demerara;
+1105001.Alface;alface;^alface;
+1105004.Coentro;coentro;^coentro;em po|semente|grao
+1105005.Couve;couve;^couve;flor|bruxelas|chinesa
+1105010.Repolho;repolho;^repolho;chucrute
+1105012.Cheiro-verde;cheiro verde|salsinha|cebolinha;^(cheiro.?verde|salsa|salsinha|cebolinha)( |$);desidrat|em po|seca|flocos|granulado
+1105019.Brócolis;brocolis;^brocol;
+1106001.Banana-da-terra;banana da terra;^banana.*terra;chips|frita
+1106003.Abacaxi;abacaxi;^abacaxi;suco|polpa|calda|desidrat|doce|refresco|gelatina|cha|iogurte
+1106004.Abacate;abacate;^abacate;guacamole
+1106005.Banana - d'água;banana nanica|banana caturra;^banana (nanica|caturra|d.?agua);chips|passa|desidrat|doce|bananada
+1106006.Banana - maçã;banana maca;^banana maca;chips|passa|desidrat|doce|bananada
+1106008.Banana - prata;banana prata;^banana prata;chips|passa|desidrat|doce|bananada
+1106011.Laranja - baía;laranja bahia|laranja baia;^laranja.*(bahia|baia|umbigo);suco
+1106015.Limão;limao;^limao;suco|refresco|tempero|sorvete|torta|cha
+1106017.Maçã;maca fuji|maca gala|maca;^maca( |$);suco|desidrat|chips|cha|vinagre|doce|passa|polpa
+1106018.Mamão;mamao;^mamao;doce|desidrat
+1106019.Manga;manga;^manga( |$);suco|polpa|desidrat|chutney
+1106020.Maracujá;maracuja;^maracuja;suco|polpa|mousse|refresco
+1106021.Melancia;melancia;^melancia;
+1106022.Melão;melao;^melao;
+1106023.Pera;pera;^pera( |$);suco|doce|calda
+1106027.Tangerina;tangerina|mexerica|ponkan;^(tangerina|mexerica|bergamota|ponkan|murcot);suco
+1106028.Uva;uva;^uva( |$);passa|suco|vinho|desidrat|geleia
+1106039.Laranja - pera;laranja pera|laranja;^laranja.*(pera|suco);suco
+1106051.Morango;morango;^morango;geleia|iogurte|calda|polpa|congelad|desidrat|bolo|cobertura
+1106084.Goiaba;goiaba;^goiaba( |$);goiabada|suco|doce
+1107009.Fígado;figado bovino;^figado;frango|pate|galinha
+1107018.Carne de porco;lombo suino|pernil suino|bisteca suina|costela suina;^(lombo|pernil|bisteca|costela|costelinha|paleta|file mignon|picanha|panceta|barriga|carre|copa|sobrepaleta|carne|cubos|iscas|pururuca)\b.*suin|^(lombo|pernil|bisteca|panceta)( |$);defumad|salgad|bacon|linguica|salsicha|presunto|calabresa|pate|banha|torresmo|bovin|frango|cordeiro|kit|acebolado|ragu|com arroz|marmita
+1107031.Carne de carneiro;cordeiro|carneiro;^(costela|costeleta|paleta|pernil|carre|lombo|file|picanha|carne|pescoco|cubos|stinco|cordeiro|carneiro)\b.*\b(cordeiro|carneiro|ovino|ovina)\b|^(cordeiro|carneiro)\b;
+1107081.Cupim;cupim;^cupim;
+1107084.Contrafilé;contra file|bife ancho;^(contra.?file|bife (de )?ancho|ancho|chorizo|bife de chorizo|entrecote);suin|frango|hamburg|almondega|empanad
+1107085.Filé-mignon;file mignon;^(file mignon|medalhao de file mignon|scalope de file mignon|tournedor).*$;suin|frango|hamburg|tilapia|empanad
+1107087.Chã de dentro;coxao mole;^(coxao mole|carne moida de coxao mole|cha de dentro);
+1107088.Alcatra;alcatra|maminha;^(alcatra|maminha|baby beef|bombom de alcatra|bombom alcatra|bife de alcatra|picanha de alcatra);suin|hamburg
+1107089.Patinho;patinho;^(patinho|bife de patinho|carne moida.*patinho);hamburg|almondega|empanad|kibe|quibe
+1107090.Lagarto redondo;lagarto redondo;^lagarto redondo;
+1107091.Lagarto comum;lagarto;^lagarto;redondo
+1107093.Músculo;musculo;^musculo;
+1107094.Pá;paleta bovina|raquete;^(paleta|raquete|miolo da pa|pa bovina|bife de pa)( |$);suin|cordeiro|\bovin|carneiro|porco|frango
+1107095.Acém;acem;^(acem|carne moida.*acem);hamburg
+1107096.Peito;peito bovino;^peito bov|^granito;frango|peru|chester
+1107097.Capa de filé;capa de file;^capa de file;
+1107099.Costela;costela bovina;^costel(a|inha)( |$);suin|porco|cordeiro|\bovin|carneiro|tempero|frango|defumad
+1107208.Picanha;picanha;^picanha;suin|porco|cordeiro|\bovin|hamburg|tempero
+1108002.Peixe - anchova;anchova;^(file de )?anchova;lata|aliche|conserva|empanad
+1108004.Peixe - corvina;corvina;^(file de |posta de )?corvina;empanad
+1108005.Peixe - cavalinha;cavalinha;^(file de )?cavalinha;lata|conserva
+1108012.Peixe - sardinha;sardinha;^(file de |files de )?sardinha;lata|conserva|oleo|molho|tomate|coqueiro|gomes|pescador|88|azeite
+1108013.Camarão;camarao;^camarao;
+1108023.Peixe - atum;atum fresco|lombo de atum;^(atum|lombo de atum|posta de atum|steak de atum|file de atum).*(fresco|congelad|resfriad);lata|conserva|oleo|molho|ralado|solido|pate|sache|pouch
+1108029.Peixe - cação;cacao;^(file de |posta de |cubos de )?cacao( |$);cacau|chocolate|em po
+1108031.Peixe - merluza;merluza;^(file de |files de )?merluza;empanad
+1108038.Peixe - pescada;pescada;^(file de |files de )?pescada;empanad
+1108045.Caranguejo;caranguejo|siri;^(caranguejo|siri|carne de siri|casquinha de siri);
+1108049.Peixe - castanha;peixe castanha;^(file de )?(peixe )?castanha( |$);caju|para|mix
+1108072.Peixe - curimatã;curimata;^(file de )?curimata;
+1108080.Peixe - tilápia;tilapia;^(file|files|isca|iscas|lombo|posta)? ?(de )?tilapia;empanad|hamburg
+1108087.Peixe - tambaqui;tambaqui;^(file de |costela de |banda de )?tambaqui;
+1108088.Peixe - dourada;dourada|dourado;^(file de |posta de )?dourad[oa]( |$);
+1108092.Peixe - filhote;filhote;^(file de |posta de )?filhote( |$);
+1109002.Presunto;presunto;^presunto;cru|parma|serrano
+1109007.Salsicha;salsicha;^salsicha;lata|conserva|vidro|vegetal
+1109008.Linguiça;linguica;^linguica;
+1109010.Mortadela;mortadela;^mortadela;
+1109012.Salame;salame;^salame;
+1109023.Bacalhau;bacalhau;^(bacalhau|lombo de bacalhau|posta de bacalhau|file de bacalhau|lascas de bacalhau|migas de bacalhau);bolinho|pastel|risoto|azeite
+1109056.Carne-seca e de sol;carne seca|charque|carne de sol;^(carne.?seca|charque|carne de sol|jerked);
+1109058.Carne de porco salgada e defumada;bacon|lombo defumado|paio;^(bacon|lombo defumado|costelinha defumada|costela suina defumada|paio|toucinho|panceta defumada|lombo canadense|pernil defumado|orelha|pe suino salgado|rabo suino);sabor|chips
+1109088.Hambúrguer;hamburguer;^ham?burg;vegetal|veg|plant|futuro|pao|molho
+1110009.Frango inteiro;frango inteiro|galeto;^(frango.*inteiro|galeto);assado|marmita
+1110010.Frango em pedaços;coxa sobrecoxa|peito de frango|asa de frango|file de frango;^(coxa|sobrecoxa|coxinha da asa|asa|asinha|meio da asa|file de peito|peito|file de coxa|filezinho|file sassami|sassami|drumet|tulipa|file de frango|frango a passarinho|frango em pedacos|frango cortes)\b.*frango|^frango (a passarinho|em pedacos|cortes);empanad|nugget|grelhado|marmita|desfiado|strogonoff|pronto|arroz|feijao|farofa|quinoa|pure
+1110044.Ovo de galinha;ovos;^ovos?( |$);codorna|pascoa|chocolate|em po|liquido|macarrao|massa
+1111004.Leite longa vida;leite uht|leite longa vida;^leite.*(uht|longa vida|integral|desnatado|semidesnatado);em po|condensado|fermentado|coco|vegetal|amendoa|aveia|soja|chocolate|achocolatado|sabor|creme|bebida
+1111008.Leite condensado;leite condensado;^leite condensado;
+1111009.Leite em pó;leite em po;^leite (em )?po;formula|infantil|aptamil|nan |milnutri|enfamil
+1111011.Queijo;queijo;^queijo;pao de queijo|biscoito|salgadinho|molho|sabor|tempero|petit suisse|palitos
+1111012.Creme de leite;creme de leite;^creme de leite;
+1111019.Iogurte e bebidas lácteas;iogurte|bebida lactea;^(iogurte|bebida lactea|petit suisse|queijo petit suisse|coalhada|danoninho);chocolate|achocolat|toddynho
+1111021.Requeijão;requeijao;^requeijao;
+1111031.Manteiga;manteiga;^manteiga;amendoim|cacau|biscoito|pipoca
+1111038.Leite fermentado;leite fermentado;^leite fermentado;
+1111051.Leite com sabor;achocolatado liquido|bebida lactea chocolate|toddynho;^(bebida lactea.*(chocolate|achocolat)|achocolatado (liquido|pronto)|toddynho|nescau.*pronto|leite.*sabor);em po|sobremesa
+1112003.Biscoito;biscoito|bolacha;^(biscoito|bolacha|cookie|wafer|rosquinha|cream cracker);
+1112015.Pão francês;pao frances;^(pao frances|pao de sal|cacetinho);
+1112017.Pão doce;pao doce|bisnaguinha|pao de leite;^(pao doce|pao de mel|sonho|rosca|bisnaguinha|pao de leite|brioche|mini brioche|pao hot dog|pao de hamburguer|pao para hot dog|pao para hamburguer);
+1112018.Pão de forma;pao de forma;^pao (de forma|forma|integral|fatiado);
+1112019.Bolo;bolo;^(bolo|bolinho)( |$);mistura|massa para|forma|po para|bacalhau|arroz|carne|mandioca|queijo|congelad
+1112025.Pão de queijo;pao de queijo;^pao de queijo;mistura|po para
+1113013.Óleo de soja;oleo de soja;^oleo de soja;
+1113014.Azeite de oliva;azeite de oliva;^azeite;dende
+1113040.Margarina;margarina;^(margarina|creme vegetal);
+1114001.Suco de frutas;suco|nectar;^(suco|nectar);em po|po para|refresco
+1114003.Polpa de fruta (congelada);polpa de fruta;^polpa;tomate|cafe|sopa
+1114004.Açaí (emulsão);acai;^acai;suco|iogurte|bebida
+1114022.Café moído;cafe torrado e moido|cafe moido;^cafe.*(moido|torrado);capsula|soluvel|grao|filtro|cappuccino|cafeteira|dolce gusto|nespresso
+1114023.Café solúvel;cafe soluvel;^(cafe.*soluvel|nescafe);cappuccino|capsula|bebida|suplemento|dolce gusto
+1114083.Refrigerante e água mineral;refrigerante|agua mineral;^(refrigerante|agua mineral|agua (sem|com) gas);coco
+1114084.Cerveja;cerveja;^cerveja;copo|caneca|taca|balde
+1114085.Outras bebidas alcoólicas;vodka|cachaca|whisky|gin|licor;^(vodka|cachaca|whisky|whiskey|gin|licor|rum|tequila|conhaque|aguardente|bitter|aperitivo|campari|steinhaeger|vermute|saque)( |$);batata|cebola|copo|taca|bombom|chocolate|tonica
+1114087.Vinho;vinho|vinho tinto|vinho branco|espumante;^(vinho|espumante|champagne|frisante|prosecco)( |$);vinagre|taca|abridor
+1114090.Suco em pó;refresco em po|suco em po;^(refresco|suco em po|tang|clight)( |$);
+1114091.Chá mate (erva mate);erva mate|cha mate;^(erva.?mate|erva para (chimarrao|terere)|cha mate)( |$);lata|garrafa|gas|ml|limao|pessego|zero|1l|caixa 250
+1115013.Alimento infantil;papinha|mucilon|cereal infantil|formula infantil;^(papinha|alimento infantil|mucilon|farinha lactea|cereal infantil|formula infantil|nestle baby);fralda|lenco|shampoo|mamadeira
+1115016.Palmito em conserva;palmito;^palmito;
+1115017.Pepino em conserva;pepino em conserva|picles;^(pepino.*(conserva|vidro)|picles);
+1115039.Sardinha em conserva;sardinha em oleo|sardinha com molho;^(sardinha|file de sardinha|files de sardinha).*(oleo|molho|tomate|conserva|lata|azeite);
+1115050.Salsicha em conserva;salsicha em conserva|salsicha lata;^salsicha.*(lata|conserva|vidro);vegetal
+1115056.Sopa desidratada;sopa|creme de cebola;^(sopa|sopao|creme de (cebola|legumes|ervilha|galinha|milho)|cremosa);prato|tigela|colher|congelad|pronta
+1115057.Azeitona;azeitona;^azeitona;pasta|pate
+1115058.Milho-verde em conserva;milho verde conserva|milho verde lata;^milho( verde)?( |$);pipoca|espiga|canjica|fuba|farinha|flocos|creme|salgadinho|congelad|bandeja|granel|unidade|sorvete|bebida|racao
+1115075.Atum em conserva;atum lata|atum em oleo|atum solido;^(atum|file de atum)( |$);fresco|posta|lombo|congelad|steak|resfriad
+1116001.Leite de coco;leite de coco;^leite de coco;
+1116005.Atomatado;molho de tomate|extrato de tomate|passata;^(molho de tomate|molho.*tomate|extrato de tomate|polpa de tomate|passata|tomate pelado|atomatado|molho pomodoro);
+1116010.Alho;alho;^alho( |$);cebola|poro|frito|desidrat|em po|creme|molho|azeite|e sal|com sal
+1116013.Sal;sal refinado|sal grosso;^sal( |$);alho|ervas|temperado
+1116022.Colorau;colorau|colorifico;^(colorau|colorifico|urucum);
+1116033.Maionese;maionese;^maionese;
+1116041.Vinagre;vinagre;^vinagre( |$);vinagrete
+1116048.Caldo concentrado;caldo de galinha|caldo de carne|caldo de legumes;^caldo( |$);cana|mandioca|verde|pronto|sopa
+1116071.Tempero misto;tempero|sazon;^(tempero|sazon|amaciante|realcador);
+1116095.Molho de soja;shoyu|molho de soja;^(molho shoyu|shoyu|molho de soja);

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coletas de Preços – Alimentação no Domicílio | Fecomércio-RS</title>
+<link rel="icon" href="logo-fecomercio-rs.png">
+<style>
+  /* Identidade do Painel Econômico da Assessoria Econômica Fecomércio-RS */
+  :root {
+    --azul: #004B8B; --azul-2: #1f4e8c; --dourado: #C69431;
+    --tinta: #1d2330; --suave: #5f6675; --linha: #e1e4ea; --painel: #f6f7f9; --fundo: #ffffff;
+    --ok: #1f7a4d;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --serif: Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--tinta); font: 15px/1.55 var(--sans); }
+  .pe { max-width: 1080px; margin: 0 auto; padding: 32px 28px 40px; position: relative; }
+
+  .pe-head { display: flex; flex-direction: column; gap: 6px; padding-right: 300px; min-height: 130px; margin-bottom: 28px; }
+  .pe-logo { position: absolute; top: 28px; right: 28px; height: 110px; width: auto; }
+  .pe-title { font-family: var(--serif); font-weight: 400; color: var(--azul); font-size: 40px; line-height: 1.15; margin: 0; }
+  .pe-sub { color: var(--azul); font-size: 19px; margin: 0; }
+  .pe-org { color: var(--dourado); font-size: 14px; font-weight: 600; margin: 4px 0 0; letter-spacing: .01em; }
+
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 14px; margin-bottom: 22px; }
+  .kpi { background: var(--painel); border: 1px solid var(--linha); border-top: 3px solid var(--azul); border-radius: 8px; padding: 16px 18px 14px; }
+  .kpi-l { font-size: 13px; color: var(--suave); }
+  .kpi-v { font-size: 30px; color: var(--azul); font-variant-numeric: tabular-nums; line-height: 1.2; margin-top: 4px; }
+  .kpi-d { font-size: 13px; color: var(--suave); margin-top: 2px; }
+
+  .bloco { background: var(--fundo); border: 1px solid var(--linha); border-radius: 8px; padding: 22px 24px; margin-bottom: 18px; }
+  .bloco h2 { font-family: var(--serif); font-weight: 400; color: var(--azul); font-size: 22px; margin: 0 0 12px; }
+  .baixar-linha { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+  .baixar { display: inline-flex; align-items: center; gap: 10px; background: var(--azul); color: #fff; text-decoration: none;
+            font-weight: 600; font-size: 16px; padding: 13px 22px; border-radius: 6px; }
+  .baixar:hover { background: var(--azul-2); }
+  .baixar:focus-visible { outline: 3px solid var(--dourado); outline-offset: 2px; }
+  .atual { color: var(--suave); margin: 0; }
+  .atual b { color: var(--tinta); font-weight: 600; }
+
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  li strong { color: var(--azul); }
+  .outros a { color: var(--azul); font-weight: 600; }
+
+  .pe-rodape { font-size: 12px; color: var(--suave); border-top: 1px solid var(--linha); padding-top: 14px; margin-top: 28px; }
+
+  @media (max-width: 760px) {
+    .pe { padding: 20px 16px 28px; }
+    .pe-head { padding-right: 0; min-height: 0; }
+    .pe-logo { position: static; height: 56px; align-self: flex-start; margin-bottom: 8px; }
+    .pe-title { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+<div class="pe">
+  <header class="pe-head">
+    <img class="pe-logo" src="logo-fecomercio-rs.png" alt="Fecomércio-RS">
+    <h1 class="pe-title">Coletas de Preços</h1>
+    <p class="pe-sub">Alimentação no domicílio e combustíveis – acompanhamento semanal para o INPC</p>
+    <p class="pe-org">Assessoria Econômica | Fecomércio-RS</p>
+  </header>
+
+  <section class="bloco">
+    <div class="baixar-linha">
+      <a class="baixar" href="coletas_alimentos_domicilio.xlsx" download>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+        Baixar Excel
+      </a>
+      <p class="atual" id="atual">Carregando data da última atualização…</p>
+    </div>
+  </section>
+
+  <div class="grade">
+    <div class="kpi"><div class="kpi-l">Zaffari</div><div class="kpi-v" data-k="zaffari">–</div><div class="kpi-d"><span data-k="n_zaffari">–</span> subitens com preço</div></div>
+    <div class="kpi"><div class="kpi-l">Pão de Açúcar</div><div class="kpi-v" data-k="pao_de_acucar">–</div><div class="kpi-d"><span data-k="n_pao_de_acucar">–</span> subitens com preço</div></div>
+    <div class="kpi"><div class="kpi-l">Ceasa/RS – Porto Alegre</div><div class="kpi-v" data-k="ceasa">–</div><div class="kpi-d"><span data-k="n_ceasa">–</span> subitens com preço</div></div>
+    <div class="kpi"><div class="kpi-l">ANP – combustíveis (Brasil)</div><div class="kpi-v" data-k="anp">–</div><div class="kpi-d">semana encerrada</div></div>
+  </div>
+
+  <section class="bloco">
+    <h2>Como os preços são calculados</h2>
+    <ul>
+      <li><strong>Zaffari e Pão de Açúcar:</strong> todos os produtos dos sites ligados a cada subitem do INPC. Na 1ª semana, o preço do subitem é a mediana numa única unidade (R$/kg, R$/L, R$/dúzia ou R$/unid.); nas semanas seguintes, ele varia conforme os <em>mesmos produtos</em> de uma semana para a outra (média geométrica), sem efeito de troca de produtos na prateleira.</li>
+      <li><strong>Ceasa/RS:</strong> preço mais frequente do boletim de Porto Alegre (primeiro boletim de cada semana), com o mesmo encadeamento.</li>
+      <li><strong>ANP:</strong> preço médio de revenda do Levantamento de Preços de Combustíveis, Brasil.</li>
+      <li>Atualização automática toda segunda-feira.</li>
+    </ul>
+  </section>
+
+  <section class="bloco outros">
+    <h2>Outras planilhas</h2>
+    <ul>
+      <li><a href="Coleta%20autom%C3%A1tica%20Zaffari.xlsx" download>Zaffari – produtos da última coleta</a></li>
+      <li><a href="Coleta%20autom%C3%A1tica%20P%C3%A3o%20de%20A%C3%A7%C3%BAcar.xlsx" download>Pão de Açúcar – produtos da última coleta</a></li>
+    </ul>
+  </section>
+
+  <footer class="pe-rodape">Fontes: sites Zaffari e Pão de Açúcar; Ceasa/RS (boletins de preços); ANP (Levantamento de Preços de Combustíveis). Elaboração: Assessoria Econômica Fecomércio-RS.</footer>
+</div>
+<script>
+fetch("atualizacao.json", { cache: "no-store" })
+  .then(r => r.json())
+  .then(d => {
+    document.getElementById("atual").innerHTML = "Última atualização: <b>" + d.gerado_em + "</b>";
+    document.querySelectorAll("[data-k]").forEach(el => {
+      const v = d[el.dataset.k];
+      if (v !== undefined && v !== "") el.textContent = v;
+    });
+  })
+  .catch(() => { document.getElementById("atual").textContent = "Data da última atualização indisponível."; });
+</script>
+</body>
+</html>
