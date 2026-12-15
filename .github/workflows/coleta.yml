@@ -1,0 +1,71 @@
+name: Coleta semanal de preços
+
+on:
+  schedule:
+    - cron: "0 12 * * 1"   # segunda 9h (Brasília): mercados, Ceasa e ANP
+    - cron: "0 18 * * 1"   # segunda 15h (Brasília): pega o boletim do Ceasa de segunda (sai ~10h-11h)
+  workflow_dispatch:       # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      PASTA_COLETAS: ${{ github.workspace }}
+      ARQ_XLSX_COLETAS: coletas_alimentos_domicilio.xlsx
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+
+      - name: Dependências
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libpoppler-cpp-dev
+          Rscript -e 'install.packages(c("httr","jsonlite","dplyr","openxlsx","readxl","pdftools"))'
+
+      # Mercados: só uma coleta por dia (a rodada das 15h não coleta de novo)
+      - name: Zaffari
+        id: zaf
+        continue-on-error: true
+        run: |
+          if [ -f "Base Zaffari/ZAF_$(date +%F).csv" ]; then echo "Zaffari já coletado hoje"; else Rscript coleta_zaffari.R; fi
+
+      - name: Pão de Açúcar
+        id: pa
+        continue-on-error: true
+        run: |
+          if [ -f "Base Pão de Açúcar/PA_$(date +%F).csv" ]; then echo "Pão de Açúcar já coletado hoje"; else Rscript coleta_pao_de_acucar.R; fi
+
+      - name: Ceasa/RS
+        id: ceasa
+        continue-on-error: true
+        run: Rscript ceasa_coleta.R
+
+      - name: ANP e Excel consolidado
+        id: resumo
+        run: Rscript resumo_coletas.R
+
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Coleta $(date +'%d/%m/%Y %H:%M')"
+          git push
+
+      # Se alguma fonte falhou, o Excel sai com as demais e o GitHub manda e-mail de falha
+      - name: Conferir falhas
+        if: steps.zaf.outcome == 'failure' || steps.pa.outcome == 'failure' || steps.ceasa.outcome == 'failure'
+        run: |
+          echo "Zaffari: ${{ steps.zaf.outcome }} | Pão de Açúcar: ${{ steps.pa.outcome }} | Ceasa: ${{ steps.ceasa.outcome }}"
+          exit 1
