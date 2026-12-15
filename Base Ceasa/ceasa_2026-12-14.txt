@@ -1,0 +1,252 @@
+DATA 14/12/2026
+VERDURAS E LEGUMES
+Abobora KG R$ 4.50 R$ 4.00 R$ 2.50
+Abobrinha Italiana KG R$ 2.77 R$ 2.22 R$ 1.66
+Abobrinha Tronco KG R$ 2.67 R$ 2.67 R$ 2.00
+Acelga DZ R$ 30.00 R$ 25.00 R$ 25.00
+Agrião DZ R$ 20.00 R$ 15.00 R$ 15.00
+Aipo Salsão DZ R$ 120.00 R$ 120.00 R$ 96.00
+Alcachofra UND R$ 8.57 R$ 8.57 R$ 8.57
+Alecrim MOL R$ 3.00 R$ 2.50 R$ 2.00
+Alface Americana DZ R$ 30.00 R$ 20.00 R$ 18.00
+Alface Crespa DZ R$ 20.00 R$ 15.00 R$ 12.00
+Alface Lisa DZ R$ 20.00 R$ 15.00 R$ 15.00
+Alface Mimosa DZ R$ 20.00 R$ 15.00 R$ 15.00
+Alho Importado KG R$ 23.00 R$ 22.00 R$ 18.00
+Alho Macho KG R$ 25.00 R$ 20.00 R$ 20.00
+Alho Nacional KG R$ 21.00 R$ 19.50 R$ 10.00
+Alho Poro DZ R$ 20.00 R$ 15.00 R$ 15.00
+Batata Branca KG R$ 6.00 R$ 5.20 R$ 4.80
+Batata Doce KG R$ 4.00 R$ 3.50 R$ 2.25
+Batata Rosa KG R$ 6.40 R$ 5.20 R$ 5.00
+Berinjela KG R$ 7.00 R$ 6.50 R$ 5.00
+Beterraba KG R$ 6.50 R$ 6.00 R$ 5.00
+Brocolis DZ R$ 50.00 R$ 40.00 R$ 30.00
+Brotos Dirversos KG R$ 11.33 R$ 11.33 R$ 11.33
+Cara KG R$ 8.67 R$ 8.67 R$ 8.67
+Cebola Importada KG R$ 7.00 R$ 7.00 R$ 6.00
+Cebola Nacional KG R$ 8.00 R$ 6.50 R$ 6.00
+Cebola Roxa KG R$ 9.00 R$ 7.50 R$ 7.00
+Cenoura KG R$ 4.50 R$ 4.00 R$ 3.50
+Cenoura Baby KG R$ 48.00 R$ 24.00 R$ 24.00
+Chicória DZ R$ 20.00 R$ 15.00 R$ 15.00
+Chuchu KG R$ 4.44 R$ 3.88 R$ 3.33
+Chuchu Mini KG R$ 20.00 R$ 15.00 R$ 15.00
+Couve Chinesa DZ R$ 60.00 R$ 50.00 R$ 40.00
+Couve Flor DZ R$ 50.00 R$ 40.00 R$ 30.00
+Couve Manteiga DZ R$ 25.00 R$ 20.00 R$ 15.00
+Couve Verde DZ R$ 15.00 R$ 15.00 R$ 12.00
+Endivia KG R$ 60.00 R$ 60.00 R$ 60.00
+Erva Doce / Funcho DZ R$ 90.00 R$ 84.00 R$ 72.00
+Ervas Aromaticas MOL R$ 3.00 R$ 2.00 R$ 2.00
+Ervilha KG R$ 40.00 R$ 40.00 R$ 40.00
+Ervilha Torta KG R$ 43.75 R$ 43.75 R$ 43.75
+Espinafre DZ R$ 30.00 R$ 20.00 R$ 20.00
+Fava KG R$ 0.00 R$ 0.00 R$ 0.00
+Flores Comestiveis BDJ R$ 25.00 R$ 15.00 R$ 12.00
+Gengibre KG R$ 12.00 R$ 12.00 R$ 10.00
+Inhame KG R$ 8.67 R$ 8.67 R$ 8.67
+Louro MOL R$ 2.50 R$ 2.00 R$ 2.00
+Mandioca KG R$ 2.75 R$ 2.50 R$ 2.00
+Mandioquinha KG R$ 16.00 R$ 10.00 R$ 10.00
+Manjericão MOL R$ 3.00 R$ 3.00 R$ 2.00
+Manjerona MOL R$ 3.00 R$ 2.50 R$ 2.00
+Maxixe KG R$ 28.00 R$ 28.00 R$ 28.00
+Milho Verde(3UN) BDJ R$ 4.50 R$ 4.00 R$ 3.00
+Mogango KG R$ 4.50 R$ 4.00 R$ 3.75
+Moranga Amarela / Vermelha KG R$ 2.22 R$ 2.22 R$ 1.94
+Moranga Cabotiá KG R$ 3.88 R$ 3.88 R$ 3.33
+Moranga Mini KG R$ 30.00 R$ 20.00 R$ 20.00
+Mostarda DZ R$ 25.00 R$ 20.00 R$ 20.00
+Nabo KG R$ 5.00 R$ 4.00 R$ 3.50
+Pepino Conserva KG R$ 11.11 R$ 8.33 R$ 8.33
+Pepino Japones KG R$ 5.55 R$ 3.88 R$ 3.33
+Pepino Salada KG R$ 3.88 R$ 3.33 R$ 2.77
+Pimenta KG R$ 55.00 R$ 25.00 R$ 25.00
+Pimentão Amarelo KG R$ 18.00 R$ 17.00 R$ 14.00
+Pimentão Capeleti KG R$ 18.75 R$ 18.75 R$ 15.00
+Pimentão Mini KG R$ 40.00 R$ 40.00 R$ 40.00
+Pimentão Verde KG R$ 10.00 R$ 8.00 R$ 6.00
+Pimentão Vermelho KG R$ 18.00 R$ 17.00 R$ 14.00
+Quiabo KG R$ 20.00 R$ 20.00 R$ 20.00
+Rabanete KG R$ 4.00 R$ 4.00 R$ 3.50
+Radite / Almeirão DZ R$ 20.00 R$ 15.00 R$ 15.00
+Raiz Forte KG R$ 0.00 R$ 0.00 R$ 0.00
+Repolho Roxo DZ R$ 50.00 R$ 50.00 R$ 45.00
+Repolho Verde KG R$ 2.22 R$ 1.67 R$ 1.38
+Rúcula DZ R$ 25.00 R$ 20.00 R$ 20.00
+Sálvia MOL R$ 2.00 R$ 2.00 R$ 1.50
+Tempero Verde DZ R$ 15.00 R$ 15.00 R$ 10.00
+Tomate Cereja (Mini Tomates) KG R$ 23.00 R$ 22.00 R$ 22.00
+Tomate Gaucho KG R$ 15.00 R$ 14.00 R$ 12.50
+Tomate Italiano KG R$ 15.00 R$ 14.00 R$ 11.50
+Tomate Longa Vida KG R$ 14.50 R$ 12.50 R$ 11.00
+Tomate Rasteiro KG R$ 8.42 R$ 8.42 R$ 6.32
+Vagem KG R$ 12.00 R$ 9.00 R$ 7.00
+Yacon KG R$ 12.67 R$ 12.67 R$ 12.67
+FRUTAS
+Abacate Avocado KG R$ 22.00 R$ 19.00 R$ 19.00
+Abacate Comum KG R$ 7.77 R$ 7.22 R$ 5.00
+Abacaxi Perola UND R$ 13.00 R$ 7.00 R$ 6.00
+Abacaxi Terra de Areia UND R$ 5.00 R$ 4.66 R$ 4.00
+Acerola KG R$ 39.00 R$ 39.00 R$ 39.00
+Ameixa Importada KG R$ 18.87 R$ 18.87 R$ 14.44
+Ameixa Nacional KG R$ 19.17 R$ 8.00 R$ 5.00
+Amora Preta KG R$ 120.00 R$ 100.00 R$ 100.00
+Banana Caturra / Nanica KG R$ 4.50 R$ 3.00 R$ 2.50
+Banana Maçã KG R$ 12.00 R$ 9.44 R$ 7.00
+Banana Prata / Branca KG R$ 6.50 R$ 3.50 R$ 2.50
+Banana Terras e Outras KG R$ 10.00 R$ 7.00 R$ 7.00
+Caqui Chocolate KG R$ 0.00 R$ 0.00 R$ 0.00
+Caqui Fuyu KG R$ 0.00 R$ 0.00 R$ 0.00
+Caqui Importado KG R$ 32.00 R$ 12.00 R$ 12.00
+Caqui Mole KG R$ 22.00 R$ 16.00 R$ 10.00
+Carambola KG R$ 20.00 R$ 20.00 R$ 20.00
+Cereja Importada KG R$ 56.00 R$ 28.00 R$ 28.00
+Coco Seco KG R$ 7.22 R$ 7.22 R$ 5.55
+Coco Verde UND R$ 6.00 R$ 6.00 R$ 5.55
+Figo Maduro KG R$ 30.00 R$ 30.00 R$ 13.89
+Figo Verde KG R$ 10.00 R$ 10.00 R$ 10.00
+Fisális KG R$ 85.00 R$ 85.00 R$ 85.00
+Fisális Importada KG R$ 125.00 R$ 87.50 R$ 87.50
+Framboesa KG R$ 120.00 R$ 120.00 R$ 120.00
+Fruta do conde / Pinha KG R$ 12.50 R$ 7.78 R$ 5.00
+Goiaba KG R$ 12.50 R$ 8.89 R$ 5.00
+Graviola KG R$ 26.00 R$ 26.00 R$ 26.00
+Jabuticaba KG R$ 40.00 R$ 40.00 R$ 11.11
+Jaca UND R$ 35.00 R$ 35.00 R$ 35.00
+Jiló KG R$ 13.00 R$ 13.00 R$ 13.00
+Kinkan KG R$ 40.00 R$ 10.00 R$ 10.00
+Kiwi Importado KG R$ 44.64 R$ 44.64 R$ 19.00
+Kiwi Nacional KG R$ 19.00 R$ 12.50 R$ 10.00
+Laranja do Céu KG R$ 3.33 R$ 2.78 R$ 2.22
+Laranja Importada KG R$ 7.00 R$ 6.00 R$ 6.00
+Laranja Suco KG R$ 2.22 R$ 1.94 R$ 1.66
+Laranja Umbigo (Bahia) KG R$ 10.00 R$ 8.33 R$ 3.33
+Lichia KG R$ 70.00 R$ 70.00 R$ 70.00
+Lima KG R$ 8.33 R$ 7.22 R$ 7.22
+Limão Importado KG R$ 8.00 R$ 8.00 R$ 6.67
+Limão Siciliano KG R$ 8.67 R$ 8.67 R$ 8.33
+Limão Taiti KG R$ 5.00 R$ 4.16 R$ 3.61
+Mamão Amazonas (Papaia) KG R$ 10.00 R$ 9.00 R$ 7.00
+Mamão Formosa KG R$ 10.00 R$ 8.50 R$ 7.00
+Manga Espada KG R$ 21.25 R$ 18.75 R$ 18.75
+Manga Palmer KG R$ 4.44 R$ 4.44 R$ 3.33
+Manga Tommy Atkins KG R$ 6.66 R$ 6.66 R$ 6.11
+Mangostão KG R$ 130.00 R$ 130.00 R$ 130.00
+Maracujá Azedo KG R$ 18.00 R$ 18.00 R$ 12.00
+Maracujá Doce KG R$ 40.00 R$ 40.00 R$ 35.00
+Marmelo Nacional KG R$ 0.00 R$ 0.00 R$ 0.00
+Maça Red Importada KG R$ 11.11 R$ 8.88 R$ 7.77
+Maçã Fugi Importada KG R$ 14.44 R$ 11.11 R$ 5.55
+Maçã Fugi Nacional KG R$ 7.80 R$ 5.28 R$ 3.33
+Maçã Gala Importada KG R$ 10.00 R$ 9.72 R$ 9.72
+Maçã Gala Nacional KG R$ 7.80 R$ 6.00 R$ 3.33
+Maçã Golden Importada KG R$ 0.00 R$ 0.00 R$ 0.00
+Maçã Granny Smith KG R$ 13.06 R$ 13.06 R$ 8.99
+Maçã Red Delicious KG R$ 11.11 R$ 10.00 R$ 7.77
+Melancia KG R$ 2.50 R$ 2.30 R$ 2.00
+Melancia Kodama / Baby KG R$ 8.50 R$ 5.00 R$ 5.00
+Melancia Pingo Doce KG R$ 8.50 R$ 8.50 R$ 5.00
+Melão Cantaloupe KG R$ 10.00 R$ 7.78 R$ 7.78
+Melão Comum (Gaucho) KG R$ 5.55 R$ 4.46 R$ 3.33
+Melão Espanhol KG R$ 6.15 R$ 4.61 R$ 4.61
+Melão Galia KG R$ 7.00 R$ 7.00 R$ 7.00
+Melão Importado KG R$ 0.00 R$ 0.00 R$ 0.00
+Melão Orange KG R$ 13.33 R$ 8.00 R$ 8.00
+Melão Pele de Sapo KG R$ 10.00 R$ 9.50 R$ 7.50
+Melão Rei KG R$ 11.50 R$ 11.50 R$ 10.00
+Mirtilo KG R$ 120.00 R$ 108.33 R$ 108.33
+Mirtilo Importado KG R$ 115.85 R$ 115.85 R$ 115.85
+Morango KG R$ 18.00 R$ 15.00 R$ 12.00
+Nectarina KG R$ 23.75 R$ 23.75 R$ 23.75
+Nectarina Importada KG R$ 21.25 R$ 21.25 R$ 17.50
+Nespera KG R$ 42.50 R$ 42.50 R$ 25.00
+Noz Importada KG R$ 0.00 R$ 0.00 R$ 0.00
+Noz Pecã KG R$ 25.00 R$ 20.00 R$ 20.00
+Pera Asiatica Importada KG R$ 0.00 R$ 0.00 R$ 0.00
+Pera Danjou Importada KG R$ 12.22 R$ 12.22 R$ 7.78
+Pera Nacional KG R$ 5.55 R$ 4.16 R$ 3.33
+Pera Vermelha KG R$ 14.44 R$ 8.61 R$ 8.61
+Pera Vermelha Importada KG R$ 13.22 R$ 13.22 R$ 7.77
+Pera Willians / Packams KG R$ 12.22 R$ 10.00 R$ 8.06
+Pessego Importado KG R$ 21.25 R$ 21.25 R$ 18.75
+Pessego Nacional KG R$ 6.00 R$ 5.00 R$ 3.00
+Pitaya KG R$ 37.50 R$ 22.00 R$ 22.00
+Pitaya Importada KG R$ 37.50 R$ 37.50 R$ 37.50
+Romã KG R$ 37.50 R$ 31.67 R$ 31.67
+Romã Importada KG R$ 35.00 R$ 25.00 R$ 25.00
+Tamarindo KG R$ 53.33 R$ 53.33 R$ 53.33
+Tangerina Comum / Cai KG R$ 0.00 R$ 0.00 R$ 0.00
+Tangerina Montenegrina KG R$ 4.50 R$ 3.99 R$ 2.78
+Tangerina Murcott KG R$ 5.55 R$ 5.00 R$ 3.33
+Tangerina Outras KG R$ 11.11 R$ 11.11 R$ 7.22
+Tangerina Outras Importada KG R$ 13.33 R$ 13.33 R$ 10.00
+Tangerina Ponkan KG R$ 0.00 R$ 0.00 R$ 0.00
+Tâmara KG R$ 65.00 R$ 65.00 R$ 65.00
+Uva Comum de Mesa KG R$ 10.71 R$ 10.00 R$ 5.00
+Uva Fina Mesa KG R$ 22.00 R$ 14.38 R$ 14.38
+Uva Importada KG R$ 22.00 R$ 22.00 R$ 14.38
+CARNES
+Acém KG R$ 37.90 R$ 35.95 R$ 35.95
+Alcatra KG R$ 55.98 R$ 55.98 R$ 54.90
+Costela Bovina KG R$ 26.90 R$ 25.99 R$ 25.99
+Costela Ovina KG R$ 59.00 R$ 39.90 R$ 39.90
+Costela Suína KG R$ 19.95 R$ 19.95 R$ 19.95
+Coxa e Sobrecoxa de Frango KG R$ 9.29 R$ 8.99 R$ 8.99
+Coxão Mole KG R$ 46.95 R$ 46.95 R$ 44.50
+Entrecot KG R$ 57.98 R$ 57.98 R$ 54.90
+Filé de Frango KG R$ 17.38 R$ 16.99 R$ 16.99
+Filé Mignon KG R$ 119.98 R$ 119.98 R$ 104.90
+Filé Sassami de Frango KG R$ 18.98 R$ 18.98 R$ 18.50
+Linguiça Toscana KG R$ 19.97 R$ 14.90 R$ 14.90
+Paleta Bovina KG R$ 39.90 R$ 37.98 R$ 37.97
+Paleta Ovina KG R$ 68.90 R$ 68.90 R$ 68.90
+Paleta Suína KG R$ 19.98 R$ 19.98 R$ 19.98
+Patinho KG R$ 46.95 R$ 46.95 R$ 46.95
+Pernil Ovino KG R$ 68.90 R$ 68.90 R$ 59.00
+Pernil Suino KG R$ 17.98 R$ 14.90 R$ 14.90
+Vazio KG R$ 48.90 R$ 47.98 R$ 47.98
+PESCADOS E FRUTOS DO MAR
+Camarão 7 Barbas KG R$ 60.37 R$ 48.90 R$ 48.90
+Camarão Carabineiro Inteiro KG R$ 340.00 R$ 340.00 R$ 215.89
+Camarão Cinza (Vannamei) Des. Evisc. C/ Cauda KG R$ 101.41 R$ 91.90 R$ 91.90
+Camarão Cinza (Vannamei) Inteiro KG R$ 59.90 R$ 59.90 R$ 45.49
+Camarão Cinza (Vannamei) Sem Cabeça KG R$ 101.41 R$ 72.90 R$ 72.90
+Camarão Rosa Desc. Evisc. KG R$ 218.00 R$ 218.00 R$ 183.49
+Corvina Inteira KG R$ 10.69 R$ 10.69 R$ 10.69
+Filé de Anjo KG R$ 29.05 R$ 29.05 R$ 29.05
+Filé de Cambucu KG R$ 42.25 R$ 42.25 R$ 42.25
+Filé de Cação KG R$ 36.61 R$ 33.00 R$ 33.00
+Filé de Congro Rosa KG R$ 89.83 R$ 59.90 R$ 59.90
+Filé de Dourado KG R$ 89.81 R$ 89.81 R$ 89.81
+Filé de Linguado KG R$ 87.90 R$ 87.90 R$ 32.29
+Filé de Merluza KG R$ 51.62 R$ 51.62 R$ 51.62
+Filé de Panga KG R$ 25.81 R$ 25.81 R$ 25.81
+Filé de Pescada KG R$ 99.90 R$ 99.90 R$ 88.45
+Filé de Polaca KG R$ 36.50 R$ 36.50 R$ 36.50
+Filé de Salmão com Pele KG R$ 88.00 R$ 88.00 R$ 86.30
+Filé de Salmão com Pele em Pedaços KG R$ 120.74 R$ 120.74 R$ 120.74
+Filé de Salmão sem Pele KG R$ 129.49 R$ 92.00 R$ 92.00
+Filé de Salmão sem Pele em Pedaços KG R$ 84.13 R$ 84.13 R$ 84.13
+Filé de Tilápia KG R$ 54.98 R$ 43.90 R$ 43.90
+Filé de Traira KG R$ 40.36 R$ 40.36 R$ 40.36
+Lagosta Inteira KG R$ 197.53 R$ 197.53 R$ 197.53
+Lombo de Bacalhau Dessalgado KG R$ 170.81 R$ 170.81 R$ 170.81
+Polvo Eviscerado Peruano KG R$ 112.70 R$ 112.70 R$ 64.69
+Polvo Inteiro KG R$ 99.90 R$ 99.90 R$ 87.10
+Tainha Eviscerada KG R$ 15.01 R$ 15.01 R$ 15.01
+Traira Eviscerada KG R$ 21.49 R$ 21.49 R$ 21.49
+DIVERSOS
+Amendoim Com Casca KG R$ 11.00 R$ 11.00 R$ 10.00
+Amendoim Sem Casca KG R$ 10.00 R$ 9.20 R$ 9.20
+Feijão KG R$ 6.00 R$ 6.00 R$ 6.00
+Lentilha KG R$ 20.00 R$ 15.00 R$ 15.00
+Mel KG R$ 30.00 R$ 30.00 R$ 25.00
+Milho Pipoca KG R$ 10.00 R$ 5.20 R$ 5.20
+Milho Ração KG R$ 1.80 R$ 1.60 R$ 1.40
+Ovo Branco CX30DZ CX 30B/30U R$ 180.00 R$ 155.00 R$ 150.00
+Ovo Caipira CX30DZ CX R$ 330.00 R$ 300.00 R$ 300.00
+Ovo Codorna CXT CXT R$ 7.50 R$ 7.00 R$ 6.50
+Ovo Vermelho CX30DZ CX 30B/30U R$ 190.00 R$ 170.00 R$ 160.00
+Pinhão KG R$ 0.00 R$ 0.00 R$ 0.00
